@@ -1,0 +1,1445 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+  <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="generator" content="PhpSpreadsheet, https://github.com/PHPOffice/PhpSpreadsheet">
+      <meta name="author" content="openpyxl" />
+      <meta name="company" content="Microsoft Corporation" />
+    <style type="text/css">
+      html { font-family:Calibri, Arial, Helvetica, sans-serif; font-size:11pt; background-color:white }
+      a.comment-indicator:hover + div.comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em }
+      a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em }
+      div.comment { display:none }
+      table { border-collapse:collapse; page-break-after:always }
+      .gridlines td { border:1px dotted black }
+      .gridlines th { border:1px dotted black }
+      .b { text-align:center }
+      .e { text-align:center }
+      .f { text-align:right }
+      .inlineStr { text-align:left }
+      .n { text-align:right }
+      .s { text-align:left }
+      td.style0 { vertical-align:bottom; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:11pt; background-color:#FFFFFF }
+      th.style0 { vertical-align:bottom; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:11pt; background-color:#FFFFFF }
+      td.style1 { vertical-align:bottom; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:1px solid #000000 !important; font-weight:bold; color:#FFFFFF; font-family:'Calibri'; font-size:10pt; background-color:#3C2A22 }
+      th.style1 { vertical-align:bottom; text-align:center; border-bottom:1px solid #000000 !important; border-top:1px solid #000000 !important; border-left:1px solid #000000 !important; border-right:1px solid #000000 !important; font-weight:bold; color:#FFFFFF; font-family:'Calibri'; font-size:10pt; background-color:#3C2A22 }
+      td.style2 { vertical-align:middle; text-align:right; padding-right:0px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:11pt; background-color:#FFFFFF }
+      th.style2 { vertical-align:middle; text-align:right; padding-right:0px; border-bottom:none #000000; border-top:none #000000; border-left:none #000000; border-right:none #000000; color:#000000; font-family:'Calibri'; font-size:11pt; background-color:#FFFFFF }
+      table.sheet0 col.col0 { width:142.3333317pt }
+      table.sheet0 col.col1 { width:213.49999755pt }
+      table.sheet0 col.col2 { width:75.91111024pt }
+      table.sheet0 col.col3 { width:75.91111024pt }
+      table.sheet0 col.col4 { width:118.61110975pt }
+      table.sheet0 tr { height:15pt }
+    </style>
+  </head>
+
+  <body>
+<style>
+@page { margin-left: 0.75in; margin-right: 0.75in; margin-top: 1in; margin-bottom: 1in; }
+body { margin-left: 0.75in; margin-right: 0.75in; margin-top: 1in; margin-bottom: 1in; }
+</style>
+    <table border="0" cellpadding="0" cellspacing="0" id="sheet0" class="sheet0 gridlines">
+        <col class="col0">
+        <col class="col1">
+        <col class="col2">
+        <col class="col3">
+        <col class="col4">
+        <tbody>
+          <tr class="row0">
+            <td class="column0 style1 inlineStr">القسم</td>
+            <td class="column1 style1 inlineStr">الصنف</td>
+            <td class="column2 style1 inlineStr">السعر 1</td>
+            <td class="column3 style1 inlineStr">السعر 2</td>
+            <td class="column4 style1 inlineStr">تفاصيل الحجم</td>
+          </tr>
+          <tr class="row1">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">كافيه لاتيه</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row2">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">كابتشينو</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row3">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">كورتادو</td>
+            <td class="column2 style2 inlineStr">55</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row4">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">فلات وايت</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row5">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">كونبانا</td>
+            <td class="column2 style2 inlineStr">55</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row6">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">افوجاتو</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row7">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">موكا</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row8">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">اسبانيش لاتيه</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row9">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">امريكان كوفي</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row10">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">فرينش بريس امريكانو</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row11">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">نسكافيه بلاك</td>
+            <td class="column2 style2 inlineStr">45</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row12">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">نسكافيه باللبن</td>
+            <td class="column2 style2 inlineStr">60</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row13">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">كافي ميل</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row14">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">سينبون لاتيه</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row15">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">سحلب</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row16">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">سحلب مع أي كاندي من اختيارك</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row17">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">سحلب فواكه</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row18">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">هوت سيدر</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row19">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">هوت شوكيلت كلاسيك</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row20">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">هوت شوكيلت نوتيلا</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row21">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">هوت هيفي دارك</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row22">
+            <td class="column0 style2 inlineStr">مشروبات قهوة ساخنة</td>
+            <td class="column1 style2 inlineStr">هوت شوكيلت وايت</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row23">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">مانجو</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row24">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">فراولة</td>
+            <td class="column2 style2 inlineStr">55</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row25">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">جوافة</td>
+            <td class="column2 style2 inlineStr">55</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row26">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">برتقال</td>
+            <td class="column2 style2 inlineStr">50</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row27">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">عناب</td>
+            <td class="column2 style2 inlineStr">50</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row28">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">ليمون</td>
+            <td class="column2 style2 inlineStr">50</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row29">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">ليمون نعناع</td>
+            <td class="column2 style2 inlineStr">45</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row30">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">خوخ</td>
+            <td class="column2 style2 inlineStr">70</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row31">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">بطيخ</td>
+            <td class="column2 style2 inlineStr">45</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row32">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">كيوي</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row33">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">كانتلوب</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row34">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">اناناس</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row35">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">موز باللبن</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row36">
+            <td class="column0 style2 inlineStr">عصائر طازجة</td>
+            <td class="column1 style2 inlineStr">بلح باللبن</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row37">
+            <td class="column0 style2 inlineStr">مشروبات الزبادي</td>
+            <td class="column1 style2 inlineStr">زبادي كلاسيك</td>
+            <td class="column2 style2 inlineStr">55</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row38">
+            <td class="column0 style2 inlineStr">مشروبات الزبادي</td>
+            <td class="column1 style2 inlineStr">زبادي توت</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row39">
+            <td class="column0 style2 inlineStr">مشروبات الزبادي</td>
+            <td class="column1 style2 inlineStr">زبادي مانجو</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row40">
+            <td class="column0 style2 inlineStr">مشروبات الزبادي</td>
+            <td class="column1 style2 inlineStr">زبادي فراولة</td>
+            <td class="column2 style2 inlineStr">80</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row41">
+            <td class="column0 style2 inlineStr">مشروبات الزبادي</td>
+            <td class="column1 style2 inlineStr">زبادي ميكس فواكه</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row42">
+            <td class="column0 style2 inlineStr">مشروبات الزبادي</td>
+            <td class="column1 style2 inlineStr">زبادي لوتس</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row43">
+            <td class="column0 style2 inlineStr">مشروبات الأفوكادو</td>
+            <td class="column1 style2 inlineStr">افوكادو كلاسيك وهو ميكس بين طعم الافوكادو وايس كريم الفانيليا والعسل</td>
+            <td class="column2 style2 inlineStr">105</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row44">
+            <td class="column0 style2 inlineStr">مشروبات الأفوكادو</td>
+            <td class="column1 style2 inlineStr">افوكادو سوبر وهو خليط ما بين عصير الافوكادو والمكسرات المميزة</td>
+            <td class="column2 style2 inlineStr">115</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row45">
+            <td class="column0 style2 inlineStr">مشروبات الأفوكادو</td>
+            <td class="column1 style2 inlineStr">افوكادو دراجون هو خليط بين عصير افوكادو مع زبدة فول سوداني والمانجو</td>
+            <td class="column2 style2 inlineStr">125</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row46">
+            <td class="column0 style2 inlineStr">مشروبات الأفوكادو</td>
+            <td class="column1 style2 inlineStr">افوكادو مارفل</td>
+            <td class="column2 style2 inlineStr">135</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row47">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">ايس لاتيه</td>
+            <td class="column2 style2 inlineStr">80</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row48">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">ايس كابتشينو</td>
+            <td class="column2 style2 inlineStr">80</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row49">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">ايس امريكان</td>
+            <td class="column2 style2 inlineStr">70</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row50">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">ايس موكا</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row51">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">ايس اسبانيش</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row52">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">ايس ماتشا لاتيه</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row53">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">ايس تشي لاتيه</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row54">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">ايس بيبي بلو</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row55">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">آيس لاتيه روز</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row56">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">ايس لاتيه باشون</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row57">
+            <td class="column0 style2 inlineStr">مشروبات القهوة المثلجة</td>
+            <td class="column1 style2 inlineStr">آيس لاتيه باستشيو</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row58">
+            <td class="column0 style2 inlineStr">مشروبات الفرابيه</td>
+            <td class="column1 style2 inlineStr">فرابيه لاتيه</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row59">
+            <td class="column0 style2 inlineStr">مشروبات الفرابيه</td>
+            <td class="column1 style2 inlineStr">فرابتشينو كلاسيك</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row60">
+            <td class="column0 style2 inlineStr">مشروبات الفرابيه</td>
+            <td class="column1 style2 inlineStr">فرابيه موكا</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row61">
+            <td class="column0 style2 inlineStr">مشروبات الفرابيه</td>
+            <td class="column1 style2 inlineStr">فرابيه كراميل</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row62">
+            <td class="column0 style2 inlineStr">مشروبات الفرابيه</td>
+            <td class="column1 style2 inlineStr">فرابيه بندق</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row63">
+            <td class="column0 style2 inlineStr">مشروبات الفرابيه</td>
+            <td class="column1 style2 inlineStr">فرابيه لوتس</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row64">
+            <td class="column0 style2 inlineStr">مشروبات الفرابيه</td>
+            <td class="column1 style2 inlineStr">فرابيه ماتشا</td>
+            <td class="column2 style2 inlineStr">110</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row65">
+            <td class="column0 style2 inlineStr">مشروبات الفرابيه</td>
+            <td class="column1 style2 inlineStr">فرابيه باستشيو</td>
+            <td class="column2 style2 inlineStr">100</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row66">
+            <td class="column0 style2 inlineStr">مشروبات الفرابيه</td>
+            <td class="column1 style2 inlineStr">فرابيه جوز الهند</td>
+            <td class="column2 style2 inlineStr">80</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row67">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">مانجو</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row68">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">فراولة</td>
+            <td class="column2 style2 inlineStr">80</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row69">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">جوافة</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row70">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">برتقال</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row71">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">لمون</td>
+            <td class="column2 style2 inlineStr">55</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row72">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">لمون نعناع</td>
+            <td class="column2 style2 inlineStr">60</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row73">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">سموزي بطيخ</td>
+            <td class="column2 style2 inlineStr">80</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row74">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">سموزي كانتلوب</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row75">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">سموزي بلو بيري</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row76">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">سموزي راز بيري</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row77">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">سموزي كيوي</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row78">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">سموزي اناناس</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row79">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">سموزي تفاح اخضر</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row80">
+            <td class="column0 style2 inlineStr">سموزي كلاسيك</td>
+            <td class="column1 style2 inlineStr">سموزي خوخ</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row81">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">فلوريدا : جوافة مانجو فراولة</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row82">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">كيوي مانجو: كيوي مانجو وايس كريم فانيليا</td>
+            <td class="column2 style2 inlineStr">105</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row83">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">فيني كوكتيل: كيوي اناناس مانجا</td>
+            <td class="column2 style2 inlineStr">105</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row84">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">ترايدنت: بطيخ وفراولة ونعناع</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row85">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">شيري جافا: جوافة كريز</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row86">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">مانجا كانتلوب: مانجا كانتلوب ايس فانليا</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row87">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">فراولة قشطة: فراولة ايس كريم فانيليا وحليب مكثف</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row88">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">مانجو كريم: مانجو وحليب مكثف وايس كريم فانليا</td>
+            <td class="column2 style2 inlineStr">105</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row89">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">تورنيدو: بلح موز زبدة فول سوداني ايس فانليا</td>
+            <td class="column2 style2 inlineStr">110</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row90">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">ماجي: مانجو ولوتس</td>
+            <td class="column2 style2 inlineStr">105</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row91">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">بينا كولادا: اناناس جوز الهند</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row92">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">كيوي لادا: كيوي جوز الهند</td>
+            <td class="column2 style2 inlineStr">105</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row93">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">سامر تايم: كانتلوب بطيخ</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row94">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">جرين هيفن: كيوي كانتلوب تفاح اخضر</td>
+            <td class="column2 style2 inlineStr">105</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row95">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">مانجو بيري: مانجا بلوبيري</td>
+            <td class="column2 style2 inlineStr">105</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row96">
+            <td class="column0 style2 inlineStr">كوكتيل</td>
+            <td class="column1 style2 inlineStr">جرين جول: جوافة تفاح اخضر</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row97">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">صودا ايطالي : سفن مع فليفر من اختيارك وسليزات لمون وتلج</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row98">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">فارما بيريل وعصير برتقال</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row99">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">فيوجن بلو</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row100">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">صن شاين</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row101">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">صن رايز</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row102">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">شيري كولا</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row103">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">بلو هاواي</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row104">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">ريدبول فايت</td>
+            <td class="column2 style2 inlineStr">130</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row105">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">موخيتو</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row106">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">موخيتو بول</td>
+            <td class="column2 style2 inlineStr">130</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row107">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">موخيتو توت</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row108">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">موخيتو باشون</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row109">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">موخيتو كيوي</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row110">
+            <td class="column0 style2 inlineStr">كوكتيل صودا</td>
+            <td class="column1 style2 inlineStr">هامر هيد</td>
+            <td class="column2 style2 inlineStr">100</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row111">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">ميلك شيك فانليا</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row112">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">ميلك شيك كراميل</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row113">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">ميلك شيك شوكولاتة</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row114">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">ميلك مانجا</td>
+            <td class="column2 style2 inlineStr">100</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row115">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">ميلك فراولة</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row116">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">ميلك بلو بيري</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row117">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">ميلك ميكس بيري</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row118">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">ميلك لوتس</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row119">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">ميلك نوتيلا</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row120">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">سنيكرز</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row121">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">كيت كات</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row122">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">اوريو</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row123">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">حلاوة</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row124">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">صوابع زينب</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row125">
+            <td class="column0 style2 inlineStr">ميلك شيك</td>
+            <td class="column1 style2 inlineStr">كنافة</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row126">
+            <td class="column0 style2 inlineStr">مشروبات الشاي المثلج</td>
+            <td class="column1 style2 inlineStr">ايس تي انيرجي</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row127">
+            <td class="column0 style2 inlineStr">مشروبات الشاي المثلج</td>
+            <td class="column1 style2 inlineStr">ايس تي بيتش</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row128">
+            <td class="column0 style2 inlineStr">مشروبات الشاي المثلج</td>
+            <td class="column1 style2 inlineStr">ايس تي روز باشون</td>
+            <td class="column2 style2 inlineStr">100</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row129">
+            <td class="column0 style2 inlineStr">مشروبات الشاي المثلج</td>
+            <td class="column1 style2 inlineStr">ايس تي توستيد</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row130">
+            <td class="column0 style2 inlineStr">مشروبات الشاي المثلج</td>
+            <td class="column1 style2 inlineStr">ايس تي بلو بيلي</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row131">
+            <td class="column0 style2 inlineStr">مشروبات الشاي المثلج</td>
+            <td class="column1 style2 inlineStr">ايس تي جرين لانتر</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row132">
+            <td class="column0 style2 inlineStr">ديزرت</td>
+            <td class="column1 style2 inlineStr">مولتن</td>
+            <td class="column2 style2 inlineStr">110</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row133">
+            <td class="column0 style2 inlineStr">ديزرت</td>
+            <td class="column1 style2 inlineStr">براوني</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row134">
+            <td class="column0 style2 inlineStr">ديزرت</td>
+            <td class="column1 style2 inlineStr">تشيز كيك</td>
+            <td class="column2 style2 inlineStr">90</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row135">
+            <td class="column0 style2 inlineStr">ديزرت</td>
+            <td class="column1 style2 inlineStr">وافل شوكلت</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row136">
+            <td class="column0 style2 inlineStr">ديزرت</td>
+            <td class="column1 style2 inlineStr">وافل وايت شوكلت</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row137">
+            <td class="column0 style2 inlineStr">ديزرت</td>
+            <td class="column1 style2 inlineStr">وافل نوتيلا</td>
+            <td class="column2 style2 inlineStr">75</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row138">
+            <td class="column0 style2 inlineStr">ديزرت</td>
+            <td class="column1 style2 inlineStr">وافل بستاشيو</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row139">
+            <td class="column0 style2 inlineStr">ديزرت</td>
+            <td class="column1 style2 inlineStr">وافل لوتس</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row140">
+            <td class="column0 style2 inlineStr">ديزرت</td>
+            <td class="column1 style2 inlineStr">وافل اورورا</td>
+            <td class="column2 style2 inlineStr">110</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row141">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">بيض سادة</td>
+            <td class="column2 style2 inlineStr">40</td>
+            <td class="column3 style2 inlineStr">25</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row142">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">بيض متزريلا</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr">45</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row143">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">بيض رومى</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr">45</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row144">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">بيض سجق مدخن</td>
+            <td class="column2 style2 inlineStr">70</td>
+            <td class="column3 style2 inlineStr">40</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row145">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">بيض بقالى</td>
+            <td class="column2 style2 inlineStr">80</td>
+            <td class="column3 style2 inlineStr">40</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row146">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">بيض بسطرمة</td>
+            <td class="column2 style2 inlineStr">67</td>
+            <td class="column3 style2 inlineStr">41</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row147">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">جبنة بالطماطم</td>
+            <td class="column2 style2 inlineStr">35</td>
+            <td class="column3 style2 inlineStr">25</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row148">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">كيرى سجق بقالى</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr">38</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row149">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">رومى</td>
+            <td class="column2 style2 inlineStr">45</td>
+            <td class="column3 style2 inlineStr">25</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row150">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">توست رومى سايح</td>
+            <td class="column2 style2 inlineStr"></td>
+            <td class="column3 style2 inlineStr">64</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row151">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">توست اسموك بيض رومى</td>
+            <td class="column2 style2 inlineStr"></td>
+            <td class="column3 style2 inlineStr">83</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row152">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">توست تركى</td>
+            <td class="column2 style2 inlineStr"></td>
+            <td class="column3 style2 inlineStr">65</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row153">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">توست تونى يونانى</td>
+            <td class="column2 style2 inlineStr"></td>
+            <td class="column3 style2 inlineStr">74</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row154">
+            <td class="column0 style2 inlineStr">الفطار</td>
+            <td class="column1 style2 inlineStr">توست مكس جبن</td>
+            <td class="column2 style2 inlineStr"></td>
+            <td class="column3 style2 inlineStr">48</td>
+            <td class="column4 style2 inlineStr">الأحجام حسب الملف</td>
+          </tr>
+          <tr class="row155">
+            <td class="column0 style2 inlineStr">سندوتشات</td>
+            <td class="column1 style2 inlineStr">كبدة</td>
+            <td class="column2 style2 inlineStr">35</td>
+            <td class="column3 style2 inlineStr">65</td>
+            <td class="column4 style2 inlineStr">عادي / لارج</td>
+          </tr>
+          <tr class="row156">
+            <td class="column0 style2 inlineStr">سندوتشات</td>
+            <td class="column1 style2 inlineStr">سجق جرل</td>
+            <td class="column2 style2 inlineStr">35</td>
+            <td class="column3 style2 inlineStr">55</td>
+            <td class="column4 style2 inlineStr">عادي / لارج</td>
+          </tr>
+          <tr class="row157">
+            <td class="column0 style2 inlineStr">سندوتشات</td>
+            <td class="column1 style2 inlineStr">سجق اسكندرانى</td>
+            <td class="column2 style2 inlineStr">35</td>
+            <td class="column3 style2 inlineStr">55</td>
+            <td class="column4 style2 inlineStr">عادي / لارج</td>
+          </tr>
+          <tr class="row158">
+            <td class="column0 style2 inlineStr">سندوتشات</td>
+            <td class="column1 style2 inlineStr">شيش</td>
+            <td class="column2 style2 inlineStr">55</td>
+            <td class="column3 style2 inlineStr">90</td>
+            <td class="column4 style2 inlineStr">عادي / لارج</td>
+          </tr>
+          <tr class="row159">
+            <td class="column0 style2 inlineStr">سندوتشات</td>
+            <td class="column1 style2 inlineStr">استربس</td>
+            <td class="column2 style2 inlineStr">55</td>
+            <td class="column3 style2 inlineStr">90</td>
+            <td class="column4 style2 inlineStr">عادي / لارج</td>
+          </tr>
+          <tr class="row160">
+            <td class="column0 style2 inlineStr">الفريد تشكن سندوتش</td>
+            <td class="column1 style2 inlineStr">جرل تشكن رانش</td>
+            <td class="column2 style2 inlineStr">152</td>
+            <td class="column3 style2 inlineStr">215</td>
+            <td class="column4 style2 inlineStr">سنجل / دبل</td>
+          </tr>
+          <tr class="row161">
+            <td class="column0 style2 inlineStr">الفريد تشكن سندوتش</td>
+            <td class="column1 style2 inlineStr">زنجر نايتى</td>
+            <td class="column2 style2 inlineStr">166</td>
+            <td class="column3 style2 inlineStr">258</td>
+            <td class="column4 style2 inlineStr">سنجل / دبل</td>
+          </tr>
+          <tr class="row162">
+            <td class="column0 style2 inlineStr">الفريد تشكن سندوتش</td>
+            <td class="column1 style2 inlineStr">زنجر اورورا</td>
+            <td class="column2 style2 inlineStr">277</td>
+            <td class="column3 style2 inlineStr">344</td>
+            <td class="column4 style2 inlineStr">سنجل / دبل</td>
+          </tr>
+          <tr class="row163">
+            <td class="column0 style2 inlineStr">البرجر</td>
+            <td class="column1 style2 inlineStr">كلاسك</td>
+            <td class="column2 style2 inlineStr">145</td>
+            <td class="column3 style2 inlineStr">225</td>
+            <td class="column4 style2 inlineStr">100 / 200 جرام</td>
+          </tr>
+          <tr class="row164">
+            <td class="column0 style2 inlineStr">البرجر</td>
+            <td class="column1 style2 inlineStr">تاكسس</td>
+            <td class="column2 style2 inlineStr">186</td>
+            <td class="column3 style2 inlineStr">257</td>
+            <td class="column4 style2 inlineStr">100 / 200 جرام</td>
+          </tr>
+          <tr class="row165">
+            <td class="column0 style2 inlineStr">البرجر</td>
+            <td class="column1 style2 inlineStr">فلوردى</td>
+            <td class="column2 style2 inlineStr">198</td>
+            <td class="column3 style2 inlineStr">275</td>
+            <td class="column4 style2 inlineStr">100 / 200 جرام</td>
+          </tr>
+          <tr class="row166">
+            <td class="column0 style2 inlineStr">البرجر</td>
+            <td class="column1 style2 inlineStr">شيكاغو</td>
+            <td class="column2 style2 inlineStr">198</td>
+            <td class="column3 style2 inlineStr">265</td>
+            <td class="column4 style2 inlineStr">100 / 200 جرام</td>
+          </tr>
+          <tr class="row167">
+            <td class="column0 style2 inlineStr">البرجر</td>
+            <td class="column1 style2 inlineStr">بلبل</td>
+            <td class="column2 style2 inlineStr">190</td>
+            <td class="column3 style2 inlineStr">230</td>
+            <td class="column4 style2 inlineStr">100 / 200 جرام</td>
+          </tr>
+          <tr class="row168">
+            <td class="column0 style2 inlineStr">البرجر</td>
+            <td class="column1 style2 inlineStr">وحش اورورا 400 جرام</td>
+            <td class="column2 style2 inlineStr">435</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr">100 / 200 جرام</td>
+          </tr>
+          <tr class="row169">
+            <td class="column0 style2 inlineStr">مكرونات - ريد صوص</td>
+            <td class="column1 style2 inlineStr">ارابياتا</td>
+            <td class="column2 style2 inlineStr">50</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row170">
+            <td class="column0 style2 inlineStr">مكرونات - ريد صوص</td>
+            <td class="column1 style2 inlineStr">كبدة</td>
+            <td class="column2 style2 inlineStr">92</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row171">
+            <td class="column0 style2 inlineStr">مكرونات - ريد صوص</td>
+            <td class="column1 style2 inlineStr">سجق</td>
+            <td class="column2 style2 inlineStr">92</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row172">
+            <td class="column0 style2 inlineStr">مكرونات - ريد صوص</td>
+            <td class="column1 style2 inlineStr">فراخ</td>
+            <td class="column2 style2 inlineStr">95</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row173">
+            <td class="column0 style2 inlineStr">مكرونات - ريد صوص</td>
+            <td class="column1 style2 inlineStr">بانية</td>
+            <td class="column2 style2 inlineStr">137</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row174">
+            <td class="column0 style2 inlineStr">مكرونات - ريد صوص</td>
+            <td class="column1 style2 inlineStr">استربس</td>
+            <td class="column2 style2 inlineStr">110</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row175">
+            <td class="column0 style2 inlineStr">مكرونات - ويت صوص</td>
+            <td class="column1 style2 inlineStr">ارابياتا</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row176">
+            <td class="column0 style2 inlineStr">مكرونات - ويت صوص</td>
+            <td class="column1 style2 inlineStr">الفريدو</td>
+            <td class="column2 style2 inlineStr">96</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row177">
+            <td class="column0 style2 inlineStr">مكرونات - ويت صوص</td>
+            <td class="column1 style2 inlineStr">باشمل</td>
+            <td class="column2 style2 inlineStr">126</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row178">
+            <td class="column0 style2 inlineStr">مكرونات - ويت صوص</td>
+            <td class="column1 style2 inlineStr">نجرسكو</td>
+            <td class="column2 style2 inlineStr">130</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row179">
+            <td class="column0 style2 inlineStr">مكرونات - ويت صوص</td>
+            <td class="column1 style2 inlineStr">كوتروفور ماجى</td>
+            <td class="column2 style2 inlineStr">130</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row180">
+            <td class="column0 style2 inlineStr">مكرونات - ويت صوص</td>
+            <td class="column1 style2 inlineStr">استربس</td>
+            <td class="column2 style2 inlineStr">110</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row181">
+            <td class="column0 style2 inlineStr">Healthy Food / سلطات</td>
+            <td class="column1 style2 inlineStr">جريك سلاط</td>
+            <td class="column2 style2 inlineStr">85</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row182">
+            <td class="column0 style2 inlineStr">Healthy Food / سلطات</td>
+            <td class="column1 style2 inlineStr">جرين سلاط</td>
+            <td class="column2 style2 inlineStr">65</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row183">
+            <td class="column0 style2 inlineStr">Healthy Food / سلطات</td>
+            <td class="column1 style2 inlineStr">سيزر سلاط</td>
+            <td class="column2 style2 inlineStr">152</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row184">
+            <td class="column0 style2 inlineStr">Healthy Food / سلطات</td>
+            <td class="column1 style2 inlineStr">تونة يونانى</td>
+            <td class="column2 style2 inlineStr">180</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row185">
+            <td class="column0 style2 inlineStr">مقبلات</td>
+            <td class="column1 style2 inlineStr">سمبوسك</td>
+            <td class="column2 style2 inlineStr">60</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row186">
+            <td class="column0 style2 inlineStr">مقبلات</td>
+            <td class="column1 style2 inlineStr">اونيون رينجز</td>
+            <td class="column2 style2 inlineStr">45</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row187">
+            <td class="column0 style2 inlineStr">مقبلات</td>
+            <td class="column1 style2 inlineStr">جارليك بريد</td>
+            <td class="column2 style2 inlineStr">32</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row188">
+            <td class="column0 style2 inlineStr">مقبلات</td>
+            <td class="column1 style2 inlineStr">كساديا لحم</td>
+            <td class="column2 style2 inlineStr">100</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row189">
+            <td class="column0 style2 inlineStr">مقبلات</td>
+            <td class="column1 style2 inlineStr">كساديا تونة</td>
+            <td class="column2 style2 inlineStr">122</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row190">
+            <td class="column0 style2 inlineStr">مقبلات</td>
+            <td class="column1 style2 inlineStr">كساديا فراخ</td>
+            <td class="column2 style2 inlineStr">113</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row191">
+            <td class="column0 style2 inlineStr">مقبلات</td>
+            <td class="column1 style2 inlineStr">حواوشى</td>
+            <td class="column2 style2 inlineStr">78</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row192">
+            <td class="column0 style2 inlineStr">مقبلات</td>
+            <td class="column1 style2 inlineStr">موتزاريلا استكس</td>
+            <td class="column2 style2 inlineStr">41</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row193">
+            <td class="column0 style2 inlineStr">مقبلات</td>
+            <td class="column1 style2 inlineStr">اورورا فلوج</td>
+            <td class="column2 style2 inlineStr">263</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row194">
+            <td class="column0 style2 inlineStr">البطاطس</td>
+            <td class="column1 style2 inlineStr">بطاطس</td>
+            <td class="column2 style2 inlineStr">25</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row195">
+            <td class="column0 style2 inlineStr">البطاطس</td>
+            <td class="column1 style2 inlineStr">بطاطس هالبينو</td>
+            <td class="column2 style2 inlineStr">46</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row196">
+            <td class="column0 style2 inlineStr">البطاطس</td>
+            <td class="column1 style2 inlineStr">بطاطس موتزاريلا</td>
+            <td class="column2 style2 inlineStr">46</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row197">
+            <td class="column0 style2 inlineStr">البطاطس</td>
+            <td class="column1 style2 inlineStr">بطاطس لودو لحم</td>
+            <td class="column2 style2 inlineStr">78</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+          <tr class="row198">
+            <td class="column0 style2 inlineStr">البطاطس</td>
+            <td class="column1 style2 inlineStr">بطاطس لودو فراخ</td>
+            <td class="column2 style2 inlineStr">74</td>
+            <td class="column3 style2 inlineStr"></td>
+            <td class="column4 style2 inlineStr"></td>
+          </tr>
+        </tbody>
+    </table>
+  </body>
+</html>
